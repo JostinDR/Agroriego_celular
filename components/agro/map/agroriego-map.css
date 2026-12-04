@@ -1,0 +1,25 @@
+/* components/agro/map/agroriego-map.css */
+.agroriego-map .leaflet-container {
+  font-family: inherit;
+  background: #ecfdf5;
+}
+
+/* Etiqueta con el nombre de cada parcela */
+.parcela-etiqueta {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #bbf7d0;
+  border-radius: 6px;
+  box-shadow: none;
+  color: #14532d;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 6px;
+}
+
+/* Barra de herramientas de dibujo (Geoman) */
+.agroriego-map .leaflet-pm-toolbar .leaflet-buttons-control-button {
+  border-radius: 6px;
+}
+.agroriego-map .leaflet-pm-toolbar .button-container.active .leaflet-buttons-control-button {
+  background-color: #dcfce7;
+}
